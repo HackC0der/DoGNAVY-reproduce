@@ -1,0 +1,41 @@
+active_provider: glm
+
+providers:
+  glm:
+    name: glm
+    base_url: https://api.z.ai/api/paas/v4
+    model: glm-5.2
+    api_key_env: GLM_API_KEY
+  glm53:
+    name: glm53
+    base_url: https://api.z.ai/api/paas/v4
+    model: glm-5.3
+    api_key_env: GLM_API_KEY
+  glm_coding:
+    name: glm_coding
+    base_url: https://api.z.ai/api/coding/paas/v4
+    model: glm-5.2
+    api_key_env: GLM_CODING_API_KEY
+    temperature: 1.0
+  deepseek:
+    name: deepseek
+    base_url: https://api.deepseek.com
+    model: deepseek-chat
+    api_key_env: DEEPSEEK_API_KEY
+    reasoning_effort: ""
+
+# paper §4.3 defaults
+max_routes: 3
+max_parallel_executors: 3
+wall_clock_limit_s: 28800
+
+# OpenCode adapter
+opencode_cmd: .tools/node_modules/opencode-linux-x64/bin/opencode
+opencode_mode: run   # run | server
+opencode_xdg_root: .tools
+
+# ablation switches (paper §4.6)
+enable_stages: true
+enable_knowledge: true
+enable_parallel: true
+enable_memory: true

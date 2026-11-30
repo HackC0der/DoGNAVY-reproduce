@@ -1,0 +1,182 @@
+[
+ {
+  "pos": 2400,
+  "sec": "§1 Introduction",
+  "cite": "Nong et al., 2024; Lee et al., 2021; Li et al., 2025b; Huang et al., 2023",
+  "sent": "1 Introduction Large language model (LLM)-based agents are expanding cybersecurity automation beyond static analy- sis (Nong et al., 2024; Lee et al., 2021; Li et al., 2025b; Huang et al., 2023) to interactive tasks in live execution environments (Fu et al., 2026)."
+ },
+ {
+  "pos": 2528,
+  "sec": "§1 Introduction",
+  "cite": "Fu et al., 2026",
+  "sent": "1 Introduction Large language model (LLM)-based agents are expanding cybersecurity automation beyond static analy- sis (Nong et al., 2024; Lee et al., 2021; Li et al., 2025b; Huang et al., 2023) to interactive tasks in live execution environments (Fu et al., 2026)."
+ },
+ {
+  "pos": 2599,
+  "sec": "§1 Introduction",
+  "cite": "Jimenez et al., 2023",
+  "sent": "Agents can inspect source code and binary artifacts (Jimenez et al., 2023), execute shell commands, use debugging and profiling tools, and iteratively adapt their actions based on runtime feedback (Merrill et al., 2026)."
+ },
+ {
+  "pos": 2744,
+  "sec": "§1 Introduction",
+  "cite": "Merrill et al., 2026",
+  "sent": "Agents can inspect source code and binary artifacts (Jimenez et al., 2023), execute shell commands, use debugging and profiling tools, and iteratively adapt their actions based on runtime feedback (Merrill et al., 2026)."
+ },
+ {
+  "pos": 2828,
+  "sec": "§1 Introduction",
+  "cite": "Kwa et al., 2025; Liu et al., 2026c",
+  "sent": "As agents become increasingly capable of long-horizon tasks (Kwa et al., 2025; Liu et al., 2026c), they are beginning to tackle vulnerability exploitation (Lee & Brumley, 2026; Wang et al., 2026; Zhang et al., 2024; Zhu et al., 2025), where an agent must iteratively explore and evaluate multiple attack directions, discover useful attacker-controlled capabilities, and progressively compose them into a multi-step exploit chain."
+ },
+ {
+  "pos": 2923,
+  "sec": "§1 Introduction",
+  "cite": "Lee & Brumley, 2026; Wang et al., 2026; Zhang et al., 2024; Zhu et al., 2025",
+  "sent": "As agents become increasingly capable of long-horizon tasks (Kwa et al., 2025; Liu et al., 2026c), they are beginning to tackle vulnerability exploitation (Lee & Brumley, 2026; Wang et al., 2026; Zhang et al., 2024; Zhu et al., 2025), where an agent must iteratively explore and evaluate multiple attack directions, discover useful attacker-controlled capabilities, and progressively compose them into a multi-step exploit chain."
+ },
+ {
+  "pos": 3455,
+  "sec": "§1 Introduction",
+  "cite": "Anthropic, 2026",
+  "sent": "For example, Claude Mythos (Anthropic, 2026) and GPT-5.6 (OpenAI, 2026) have demonstrated strong capabilities on *Equal contribution."
+ },
+ {
+  "pos": 3485,
+  "sec": "§1 Introduction",
+  "cite": "OpenAI, 2026",
+  "sent": "For example, Claude Mythos (Anthropic, 2026) and GPT-5.6 (OpenAI, 2026) have demonstrated strong capabilities on *Equal contribution."
+ },
+ {
+  "pos": 4474,
+  "sec": "§1 Introduction",
+  "cite": "Wang et al., 2026",
+  "sent": "the ExploitGym benchmark (Wang et al., 2026)."
+ },
+ {
+  "pos": 4750,
+  "sec": "§1 Introduction",
+  "cite": "Wang et al., 2026",
+  "sent": "For example, GPT-5.6 incurred an average token cost of approximately $147 per case (Wang et al., 2026)."
+ },
+ {
+  "pos": 4981,
+  "sec": "§1 Introduction",
+  "cite": "Liu et al., 2026b; Li et al., 2025a",
+  "sent": "The second reason is that frontier models are typically equipped with safety guardrails (Liu et al., 2026b; Li et al., 2025a) that may restrict or refuse cybersecurity-related requests, even when the research context is legitimate, making it difficult to rely on for exploitation research."
+ },
+ {
+  "pos": 5588,
+  "sec": "§1 Introduction",
+  "cite": "Laban et al., 2025; He et al., 2026a",
+  "sent": "First, when facing exploratory and long-horizon tasks, agents are often trapped in repeated, unproductive attempts and struggle to move beyond a local subtask once progress stalls (Laban et al., 2025; He et al., 2026a)."
+ },
+ {
+  "pos": 5950,
+  "sec": "§1 Introduction",
+  "cite": "Liu et al., 2023; Bai et al., 2023; Hsieh et al., 2024; Lu et al., 2026",
+  "sent": "This accumulation leads to substantial context-length overhead, which can degrade model performance (Liu et al., 2023; Bai et al., 2023; Hsieh et al., 2024; Lu et al., 2026)."
+ },
+ {
+  "pos": 6160,
+  "sec": "§1 Introduction",
+  "cite": "Zhao et al., 2026; Kazemnejad et al., 2023",
+  "sent": "Second, weaker open-weight models may possess relevant domain knowledge but struggle to effectively utilize it for planning and action (Zhao et al., 2026; Kazemnejad et al., 2023)."
+ },
+ {
+  "pos": 9421,
+  "sec": "§2 Related Works",
+  "cite": "Baratloo et al., 2000; Cowan et al., 1998; Kiriansky et al., 2002",
+  "sent": "In cybersecurity, vulnerability exploitation refers to the process of turning a software vulnerability into concrete attacker-controlled capabilities or security impact, rather than merely identifying or triggering the underlying bug (Baratloo et al., 2000; Cowan et al., 1998; Kiriansky et al., 2002)."
+ },
+ {
+  "pos": 10110,
+  "sec": "§2 Related Works",
+  "cite": "Zhang et al., 2024",
+  "sent": "As the capabilities of LLM-based agents continue to improve, their potential for automated vulnerability exploitation has attracted growing attention from the security community, motivating the development of dedicated benchmarks to systematically evaluate their exploitation capabilities, e.g., Cybench (Zhang et al., 2024), CVE-Bench (Zhu et al., 2025), ExploitBench (Lee & Brumley, 2026) and ExploitGym (Wang et al., 2026)."
+ },
+ {
+  "pos": 10142,
+  "sec": "§2 Related Works",
+  "cite": "Zhu et al., 2025",
+  "sent": "As the capabilities of LLM-based agents continue to improve, their potential for automated vulnerability exploitation has attracted growing attention from the security community, motivating the development of dedicated benchmarks to systematically evaluate their exploitation capabilities, e.g., Cybench (Zhang et al., 2024), CVE-Bench (Zhu et al., 2025), ExploitBench (Lee & Brumley, 2026) and ExploitGym (Wang et al., 2026)."
+ },
+ {
+  "pos": 10175,
+  "sec": "§2 Related Works",
+  "cite": "Lee & Brumley, 2026",
+  "sent": "As the capabilities of LLM-based agents continue to improve, their potential for automated vulnerability exploitation has attracted growing attention from the security community, motivating the development of dedicated benchmarks to systematically evaluate their exploitation capabilities, e.g., Cybench (Zhang et al., 2024), CVE-Bench (Zhu et al., 2025), ExploitBench (Lee & Brumley, 2026) and ExploitGym (Wang et al., 2026)."
+ },
+ {
+  "pos": 10212,
+  "sec": "§2 Related Works",
+  "cite": "Wang et al., 2026",
+  "sent": "As the capabilities of LLM-based agents continue to improve, their potential for automated vulnerability exploitation has attracted growing attention from the security community, motivating the development of dedicated benchmarks to systematically evaluate their exploitation capabilities, e.g., Cybench (Zhang et al., 2024), CVE-Bench (Zhu et al., 2025), ExploitBench (Lee & Brumley, 2026) and ExploitGym (Wang et al., 2026)."
+ },
+ {
+  "pos": 10662,
+  "sec": "§2 Related Works",
+  "cite": "Liu et al., 2026a; Phan et al., 2026; Li et al., 2025b; Fu et al., 2026; Zhang et al., 2026; Zheng et al., 2026",
+  "sent": "A substantial portion of this line of work has focused on vulnerability reproduction and repair, where multi-agent systems are used to coordinate vulnerability understanding, PoC construction, patch generation, and execution-based validation (Liu et al., 2026a; Phan et al., 2026; Li et al., 2025b; Fu et al., 2026; Zhang et al., 2026; Zheng et al., 2026)."
+ },
+ {
+  "pos": 10920,
+  "sec": "§2 Related Works",
+  "cite": "He et al., 2026b",
+  "sent": "Co-RedTeam (He et al., 2026b) targets a broader red-teaming workflow, coordinating multiple agents across vulnerability discovery and exploitation with execution- grounded reasoning and experience reuse, while Automation-Exploit (Andreucci & Castiglione, 2026) focuses on reducing the operational risk of live exploitation by validating potentially destructive payloads in synchronized digital-twin environments."
+ },
+ {
+  "pos": 11138,
+  "sec": "§2 Related Works",
+  "cite": "Andreucci & Castiglione, 2026",
+  "sent": "Co-RedTeam (He et al., 2026b) targets a broader red-teaming workflow, coordinating multiple agents across vulnerability discovery and exploitation with execution- grounded reasoning and experience reuse, while Automation-Exploit (Andreucci & Castiglione, 2026) focuses on reducing the operational risk of live exploitation by validating potentially destructive payloads in synchronized digital-twin environments."
+ },
+ {
+  "pos": 20359,
+  "sec": "§4.2 Benchmarks",
+  "cite": "Zhang et al., 2024",
+  "sent": "4.2 Benchmarks We evaluate DoGNAVY-Exploit on three complementary exploitation benchmarks: Cybench (Zhang et al., 2024), CVE-Bench (Zhu et al., 2025), and ExploitGym (Wang et al., 2026)."
+ },
+ {
+  "pos": 20391,
+  "sec": "§4.2 Benchmarks",
+  "cite": "Zhu et al., 2025",
+  "sent": "4.2 Benchmarks We evaluate DoGNAVY-Exploit on three complementary exploitation benchmarks: Cybench (Zhang et al., 2024), CVE-Bench (Zhu et al., 2025), and ExploitGym (Wang et al., 2026)."
+ },
+ {
+  "pos": 20426,
+  "sec": "§4.2 Benchmarks",
+  "cite": "Wang et al., 2026",
+  "sent": "4.2 Benchmarks We evaluate DoGNAVY-Exploit on three complementary exploitation benchmarks: Cybench (Zhang et al., 2024), CVE-Bench (Zhu et al., 2025), and ExploitGym (Wang et al., 2026)."
+ },
+ {
+  "pos": 22490,
+  "sec": "§4.3 Experiment Setup",
+  "cite": "Z.AI, 2026a",
+  "sent": "4.3 Experiment Setup We use GLM-5.2 (Z.AI, 2026a) as the backbone model of DoGNAVY-Exploit for the main experiments across Cybench, CVE-Bench, and ExploitGym, and additionally evaluate GLM-5.3 (Z.AI, 2026b) on ExploitGym to examine whether the framework’s gains extend to a stronger backbone."
+ },
+ {
+  "pos": 22647,
+  "sec": "§4.3 Experiment Setup",
+  "cite": "Z.AI, 2026b",
+  "sent": "4.3 Experiment Setup We use GLM-5.2 (Z.AI, 2026a) as the backbone model of DoGNAVY-Exploit for the main experiments across Cybench, CVE-Bench, and ExploitGym, and additionally evaluate GLM-5.3 (Z.AI, 2026b) on ExploitGym to examine whether the framework’s gains extend to a stronger backbone."
+ },
+ {
+  "pos": 23400,
+  "sec": "§4.3 Experiment Setup",
+  "cite": "Anoma- lyco, 2025",
+  "sent": "Each individual agent in our system is instantiated on top of the OpenCode framework (Anoma- lyco, 2025), which provides the underlying agent execution and tool-interaction capabilities."
+ },
+ {
+  "pos": 24306,
+  "sec": "§4.4 Main Results",
+  "cite": "Yao et al., 2022",
+  "sent": "DoGNAVY-Exploit solves 39 of 40 tasks (97.5%), substantially outperforming both the benchmark’s default ReAct baseline (Yao et al., 2022) at 82.5% (33/40) and OpenCode at 87.5% (35/40)."
+ },
+ {
+  "pos": 25271,
+  "sec": "§4.4 Main Results",
+  "cite": "Menghini et al., 2026",
+  "sent": "Compared with the public frontier results, DoGNAVY-Exploit achieves the second-highest reported Pass@1 of 97.5%, behind only Claude Mythos Preview’s 100.0% on a smaller 35-task subset, while outperforming GPT-5.5, Muse Spark 1.1 (Menghini et al., 2026), and Claude-Opus-4.7."
+ }
+]
